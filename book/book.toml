@@ -3,3 +3,7 @@ authors = []
 language = "en"
 src = "src"
 title = "Matt Cofer"
+
+[output.html]
+additional-css = ["theme/cook-mode.css"]
+additional-js = ["theme/cook-mode.js"]

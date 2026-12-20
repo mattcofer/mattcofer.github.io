@@ -4,8 +4,6 @@ Drunken Noodles, or Pad Kee Mao, is a popular Thai rice noodle stir-fry with chi
 
 <https://thewoksoflife.com/drunken-noodles-pad-kee-mao/>
 
-{{#include cook-mode.md}}
-
 ## Ingredients
 
 ### Chicken Marinade

@@ -1,7 +1,5 @@
 # Chicken Piccata
 
-{{#include cook-mode.md}}
-
 ## Ingredients
 * 2 large boneless and skinless chicken breasts, halved horizontally to make 4
 * 2 tablespoons flour (all purpose or plain)

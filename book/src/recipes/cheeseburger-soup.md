@@ -2,8 +2,6 @@
 
 <https://www.allrecipes.com/recipe/13062/cheeseburger-soup-i/>
 
-{{#include cook-mode.md}}
-
 Note: makes 8 servings
 
 ## Ingredients

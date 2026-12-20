@@ -1,7 +1,5 @@
 # Tuscan Chicken
 
-{{#include cook-mode.md}}
-
 ## Ingredients
 * 1 tablespoon extra-virgin olive oil
 * 4 boneless skinless chicken breasts

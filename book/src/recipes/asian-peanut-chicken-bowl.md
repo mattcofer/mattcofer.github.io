@@ -2,8 +2,6 @@
 
 <https://www.delish.com/cooking/recipe-ideas/a60344796/easy-peanut-chicken-protein-bowls-recipe/>
 
-{{#include cook-mode.md}}
-
 Note: makes 4 servings
 
 ## Ingredients

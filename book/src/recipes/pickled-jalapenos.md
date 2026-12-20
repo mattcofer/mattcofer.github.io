@@ -1,7 +1,5 @@
 # Pickled Jalapenos
 
-{{#include cook-mode.md}}
-
 ## Ingredients
 * 7 green jalapenos
 * 1 red jalapeno

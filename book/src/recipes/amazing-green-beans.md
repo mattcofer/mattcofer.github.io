@@ -4,8 +4,6 @@ This was originally inspired by the dish called Amazing Green Beans at Madam Mam
 * <https://hot-thai-kitchen.com/pad-kra-pao-beef/#recipe>
 * <https://thewoksoflife.com/pad-kra-pao/#recipe>
 
-{{#include cook-mode.md}}
-
 ## Ingredients
 * 5 Thai chilies diced
 * 5 cloves of garlic minced

@@ -1,7 +1,5 @@
 # Pearl Couscous with Chicken and Peas
 
-{{#include cook-mode.md}}
-
 ## Ingredients
 * 2 tablespoons extra-virgin olive oil
 * 1⅓ cups (about 7 ounces) pearl (Israeli) couscous

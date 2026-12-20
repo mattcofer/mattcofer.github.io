@@ -1,13 +1,10 @@
 # Waffles
 
-{{#include cook-mode.md}}
-
 ## Dry Ingredients
 * 2 cups flour
 * 1 Teaspoon salt
 * 4 Teaspoons baking powder
 * 2 Tablespoons sugar
-
 
 ## Wet Ingredients
 * 2 large eggs

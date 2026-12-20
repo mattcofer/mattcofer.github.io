@@ -1,7 +1,5 @@
 # Chicken and Broth
 
-{{#include cook-mode.md}}
-
 ## Ingredients
 
 * entire chicken, medium size

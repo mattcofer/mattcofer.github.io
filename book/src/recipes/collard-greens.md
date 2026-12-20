@@ -1,7 +1,5 @@
 # Collard Greens
 
-{{#include cook-mode.md}}
-
 ## Ingredients
 * 1 Tablespoon oil
 * 4 pieces of bacon diced

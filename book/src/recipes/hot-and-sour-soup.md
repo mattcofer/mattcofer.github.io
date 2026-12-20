@@ -4,8 +4,6 @@ There are a lot of varieties of this soup on the internet.  This recipe is a lit
 
 <https://www.madewithlau.com/recipes/hot-sour-soup/>
 
-{{#include cook-mode.md}}
-
 ## Ingredients
 
 ### Main Ingredients

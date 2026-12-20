@@ -1,7 +1,5 @@
 # Mexican Rice
 
-{{#include cook-mode.md}}
-
 ## Ingredients
 * 2 cups of rice
 * ½ diced white onion

@@ -1,7 +1,5 @@
 # Beef Stew
 
-{{#include cook-mode.md}}
-
 ## Ingredients
 * 3 tablespoons olive oil
 * 3 pounds beef stew meat, cut into 1-inch pieces

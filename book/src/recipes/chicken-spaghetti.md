@@ -1,7 +1,5 @@
 # Chicken Spaghetti
 
-{{#include cook-mode.md}}
-
 ## Ingredients
 
 * 3 cup [cooked chicken breast](chicken-broth.md) - best to make chicken/broth and use it
