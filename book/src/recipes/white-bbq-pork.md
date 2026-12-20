@@ -16,11 +16,11 @@ This is more a recipe for sauce and seasoning.  It doesn't really matter if you 
 * 1 Teaspoon thyme
 
 ## Sauce
-* \\( \frac{1}{2} \\) cup Duke's Mayo
+* ½ cup Duke's Mayo
 * 2 Tablespoons fresh lemon juice
 * 2 Tablespoons Apple Cider Vinegar
-* \\( \frac{1}{2} \\) Teaspoon kosher salt
-* \\( \frac{1}{4} \\) Teaspoon ground black pepper
+* ½ Teaspoon kosher salt
+* ¼ Teaspoon ground black pepper
 
 ## Instructions
 * Season meat ahead of time, apply sauce while grilling pork

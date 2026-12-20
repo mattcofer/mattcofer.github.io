@@ -11,7 +11,7 @@ Note: this makes two servings
 * 2 oz chicken (thin sliced or cubed, however you prefer)
 * 2 cups cooked rice (if fresh cooked, spread over wax paper to cool and let it dry out some)
 * 2 eggs (beaten)
-* \\( \frac{1}{2} \\) cup onion
+* ½ cup onion
 * 2 tablespoons carrot
 * 2 tablespoons green onion
 * 2 teaspoons sesame seed
@@ -28,9 +28,9 @@ Note: this makes two servings
 * 2.5oz thin sliced white onion
 * 1 oz thin sliced fresh ginger
 * 1 lemon zest
-* \\( \frac{1}{2} \\) tablespoons of lemon juice
+* ½ tablespoons of lemon juice
 * 1 cup soy sauce
-* \\( \frac{1}{2} \\) cup of white vinegar
+* ½ cup of white vinegar
 * Combine all in food processor or use immersion blender, it should have some small chunks left
 
 ## Rice Instructions

@@ -9,16 +9,16 @@ This was originally inspired by the dish called Amazing Green Beans at Madam Mam
 ## Ingredients
 * 5 Thai chilies diced
 * 5 cloves of garlic minced
-* \\( \frac{1}{2} \\) sliced onion
-* \\( \frac{1}{2} \\) cup chopped green beans
-* 1 \\( \frac{1}{2} \\) cup Thai basil roughly chopped
+* ½ sliced onion
+* ½ cup chopped green beans
+* 1½ cup Thai basil roughly chopped
 * 1 pound ground chicken
 
 ## Sauce
 * 1 Tablespoon Oyster Sauce
 * 1 Tablespoon Thin or Light Soy Sauce
 * 2 Teaspoons Fish Sauce
-* 1 \\( \frac{1}{2} \\) Teaspoon Black Soy Sauce
+* 1½ Teaspoon Black Soy Sauce
 * 2 Teaspoons Sugar
 * 2 Tablespoons water
 

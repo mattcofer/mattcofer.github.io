@@ -12,16 +12,16 @@
 * Fresh parsley (optional), chopped, to sprinkle
 
 ## Sauce
-* \\( \frac{1}{4} \\) cup butter
-* \\( \frac{1}{4} \\) cup flour
-* \\( \frac{2}{3} \\) cup [chicken broth](chicken-broth.md)
-* \\( \frac{1}{2} \\) cup half and half
-* \\( \frac{1}{2} \\) cup sour cream
+* ¼ cup butter
+* ¼ cup flour
+* ⅔ cup [chicken broth](chicken-broth.md)
+* ½ cup half and half
+* ½ cup sour cream
 * 1 cup parmesan cheese, grated
-* \\( \frac{1}{4} \\) cup dry white wine, apple juice or white grape juice
+* ¼ cup dry white wine, apple juice or white grape juice
 * 1-2 garlic cloves, minced
 * 1 teaspoon lemon juice
-* \\( \frac{1}{2} \\) teaspoon dry mustard
+* ½ teaspoon dry mustard
 * salt and pepper
 
 ## Instructions

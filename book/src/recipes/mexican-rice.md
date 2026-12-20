@@ -4,11 +4,11 @@
 
 ## Ingredients
 * 2 cups of rice
-* \\( \frac{1}{2} \\) diced white onion
-* \\( \frac{1}{2} \\) teaspoon garlic powder
-* \\( \frac{1}{2} \\) teaspoon cumin
-* \\( 1\frac{1}{2} \\) tablespoons salt
-* \\( \frac{1}{2} \\) can of tomato sauce
+* ½ diced white onion
+* ½ teaspoon garlic powder
+* ½ teaspoon cumin
+* 1½ tablespoons salt
+* ½ can of tomato sauce
 * 3 cups of water (adjust based on rice's instructions)
 * Optional: frozen peas, carrots, corn, etc... about 1 cup
 

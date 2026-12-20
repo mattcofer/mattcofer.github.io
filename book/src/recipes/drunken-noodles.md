@@ -19,7 +19,7 @@ Drunken Noodles, or Pad Kee Mao, is a popular Thai rice noodle stir-fry with chi
 * 8 oz noodle
 
 ### Sauce
-* 1 \\( \frac{1}{2} \\) teaspoons brown sugar (dissolved in 1 tablespoon hot water)
+* 1½ teaspoons brown sugar (dissolved in 1 tablespoon hot water)
 * 2 teaspoons soy sauce (Thai soy sauce preferred)
 * 1 teaspoon dark soy sauce
 * 1 tablespoon fish sauce
@@ -30,7 +30,7 @@ Drunken Noodles, or Pad Kee Mao, is a popular Thai rice noodle stir-fry with chi
 * 3 tablespoons vegetable or canola oil (divided)
 * 5 cloves garlic (sliced)
 * 2 to 6 Thai bird chilies (bruised and roughly chopped, optional)
-* \\( \frac{1}{2} \\) white onion (sliced)
+* ½ white onion (sliced)
 * 8 oz white mushroom (sliced)
 * 1 cup holy basil or Thai basil (loosely packed)
 * 2 teaspoons Shaoxing wine

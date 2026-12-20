@@ -10,10 +10,10 @@ Note: makes 8 servings
 
 ### Soup Base
 * 1 tablespoon butter
-* \\( \frac{1}{2} \\) pound ground beef
-* \\( \frac{3}{4} \\) cup chopped onion
-* \\( \frac{3}{4} \\) cup shredded carrots
-* \\( \frac{3}{4} \\) cup chopped celery
+* ½ pound ground beef
+* ¾ cup chopped onion
+* ¾ cup shredded carrots
+* ¾ cup chopped celery
 * 4 cups cubed potatoes
 * 3 cups chicken broth
 * 1 teaspoon dried basil
@@ -21,10 +21,10 @@ Note: makes 8 servings
 
 ### Cheese Sauce & Finish
 * 3 tablespoons butter
-* \\( \frac{1}{4} \\) cup all-purpose flour
-* 1 \\( \frac{1}{2} \\) cups milk
+* ¼ cup all-purpose flour
+* 1½ cups milk
 * 2 cups cubed Cheddar cheese (or shredded)
-* \\( \frac{1}{4} \\) cup sour cream
+* ¼ cup sour cream
 * Sliced green onions (for garnish)
 
 ## Instructions

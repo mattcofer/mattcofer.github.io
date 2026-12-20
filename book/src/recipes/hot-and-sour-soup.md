@@ -16,7 +16,7 @@ There are a lot of varieties of this soup on the internet.  This recipe is a lit
     * 2 oz seafood mushroom
     * 2 oz king oyster mushroom
     * 3 shiitake mushrooms
-    * \\( \frac{1}{4} \\) oz dried wood ear mushroom
+    * ¼ oz dried wood ear mushroom
     * If you use these, see recipe above to rehydrate them
 * 2 eggs
 * 1 oz red bell pepper (about half of a bell pepper, optional)
@@ -30,7 +30,7 @@ There are a lot of varieties of this soup on the internet.  This recipe is a lit
 * 1 teaspoon salt
 * 1 tablespoon sugar
 * 2 tablespoons light soy sauce
-* \\( \frac{1}{2} \\) tablespoon dark soy sauce (add more for a darker colored soup)
+* ½ tablespoon dark soy sauce (add more for a darker colored soup)
 * 3 tablespoons cornstarch
 * 2 tablespoons water (for cornstarch slurry)
 * 1 tablespoon sesame oil (to taste)

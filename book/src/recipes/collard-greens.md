@@ -5,12 +5,12 @@
 ## Ingredients
 * 1 Tablespoon oil
 * 4 pieces of bacon diced
-* \\( \frac{1}{2} \\) sweet onion diced
+* ½ sweet onion diced
 * 3 cloves minced garlic
 * 2 large bunches of collard greens
 * 2 cups of chicken stock
-* \\( \frac{1}{2} \\) Teaspoon salt
-* \\( \frac{1}{4} \\) Teaspoon pepper
+* ½ Teaspoon salt
+* ¼ Teaspoon pepper
 * 1-2 Teaspoon red pepper flakes
 * 2 Teaspoons apple cider vinegar
 

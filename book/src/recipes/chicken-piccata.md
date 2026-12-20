@@ -7,15 +7,15 @@
 * 2 tablespoons flour (all purpose or plain)
 * 2 tablespoons fresh Parmesan cheese, finely grated
 * 1 teaspoon salt
-* \\( \frac{1}{4} \\) teaspoon black cracked pepper
+* ¼ teaspoon black cracked pepper
 * 4 tablespoons unsalted butter, divided
 * 2 tablespoons olive oil, divided
 * 4 large cloves garlic, minced
-* \\( \frac{1}{4} \\) cup dry white wine (can be omitted)
-* \\( \frac{3}{4} \\) cup chicken stock
+* ¼ cup dry white wine (can be omitted)
+* ¾ cup chicken stock
 * 2 tablespoons fresh lemon juice
-* \\( \frac{1}{4} \\) cup brined capers, rinsed
-* \\( \frac{1}{4} \\) cup fresh parsley, chopped
+* ¼ cup brined capers, rinsed
+* ¼ cup fresh parsley, chopped
 * Parmesan cheese, to serve
 
 ## Instructions

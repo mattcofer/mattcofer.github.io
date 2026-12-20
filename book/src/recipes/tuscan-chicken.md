@@ -10,10 +10,10 @@
 * 1 teaspoon dried oregano
 * 3 tablespoons butter
 * 3 cloves garlic, minced
-* 1 \\( \frac{1}{2} \\) cups cherry tomatoes, halved
+* 1½ cups cherry tomatoes, halved
 * 3 cups baby spinach
-* \\( \frac{1}{2} \\) cup heavy cream
-* \\( \frac{1}{4} \\) cup freshly grated Parmesan
+* ½ cup heavy cream
+* ¼ cup freshly grated Parmesan
 * Lemon wedges, for serving
 
 ## Instructions

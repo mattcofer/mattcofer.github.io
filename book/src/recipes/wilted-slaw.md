@@ -5,9 +5,9 @@
 ## Ingredients
 * 1 medium napa cabbage
 * 4 pieces of bacon
-* \\( \frac{1}{4} \\) pound of walnut pieces
-* \\( \frac{1}{2} \\) cup Blue cheese
-* \\( \frac{1}{8} \\) cup White vinegar
+* ¼ pound of walnut pieces
+* ½ cup Blue cheese
+* ⅛ cup White vinegar
 
 ## Instructions
 * Toast walnuts in oven at 350 for about 8 minutes

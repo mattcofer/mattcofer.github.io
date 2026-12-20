@@ -1,4 +1,4 @@
-const CACHE_NAME = 'mattcofer-recipes-v7';
+const CACHE_NAME = 'mattcofer-recipes-v8';
 
 function isCacheableResponse(response) {
   return (
@@ -53,7 +53,7 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Stale-while-revalidate for static & CDN assets (CSS, JS, fonts, icons, MathJax)
+  // Stale-while-revalidate for static assets (CSS, JS, fonts, icons)
   event.respondWith(
     caches.match(event.request).then((cachedResponse) => {
       const fetchPromise = fetch(event.request)

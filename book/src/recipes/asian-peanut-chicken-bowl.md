@@ -9,7 +9,7 @@ Note: makes 4 servings
 ## Ingredients
 
 ### Roasted Vegetables
-* 1 large sweet potato, peeled and cut into \\( \frac{1}{2} \\)" cubes
+* 1 large sweet potato, peeled and cut into ½" cubes
 * 1 large red onion, finely chopped
 * 1 tablespoon extra-virgin olive oil
 * Kosher salt
@@ -18,8 +18,8 @@ Note: makes 4 servings
 ### Chicken
 * 2 (6- to 8-oz) boneless, skinless chicken breasts
 * 1 tablespoon extra-virgin olive oil
-* \\( \frac{1}{2} \\) teaspoon garlic powder
-* \\( \frac{1}{2} \\) teaspoon ground ginger
+* ½ teaspoon garlic powder
+* ½ teaspoon ground ginger
 * Kosher salt
 * Freshly ground black pepper
 

@@ -77,43 +77,6 @@
 		return;
 	}
 
-	const FRACTION_MAP = {
-		'1/2': '½',
-		'1/3': '⅓',
-		'2/3': '⅔',
-		'1/4': '¼',
-		'3/4': '¾',
-		'1/5': '⅕',
-		'2/5': '⅖',
-		'3/5': '⅗',
-		'4/5': '⅘',
-		'1/6': '⅙',
-		'5/6': '⅚',
-		'1/8': '⅛',
-		'3/8': '⅜',
-		'5/8': '⅝',
-		'7/8': '⅞'
-	};
-
-	function formatFraction(num, den) {
-		const key = `${num}/${den}`;
-		return FRACTION_MAP[key] || key;
-	}
-
-	function convertTexToText(tex) {
-		if (!tex) return '';
-		let s = tex.trim();
-		s = s.replace(/(\d+)\s*\\(?:d|t)?frac\s*\{\s*(\d+)\s*\}\s*\{\s*(\d+)\s*\}/g, (_, whole, num, den) => {
-			const frac = formatFraction(num, den);
-			return FRACTION_MAP[`${num}/${den}`] ? `${whole}${frac}` : `${whole} ${frac}`;
-		});
-		s = s.replace(/\\(?:d|t)?frac\s*\{\s*(\d+)\s*\}\s*\{\s*(\d+)\s*\}/g, (_, num, den) => {
-			return formatFraction(num, den);
-		});
-		s = s.replace(/\\[,;:! ]/g, ' ').replace(/\\text\{([^}]*)\}/g, '$1');
-		return s.trim();
-	}
-
 	function extractNodeText(node) {
 		if (!node) return '';
 		if (node.nodeType === Node.TEXT_NODE) {
@@ -123,44 +86,11 @@
 			return '';
 		}
 		const tag = node.tagName.toLowerCase();
-		if (tag === 'ul' || tag === 'ol') {
+		if (tag === 'ul' || tag === 'ol' || tag === 'script') {
 			return '';
 		}
 		if (tag === 'br') {
 			return ' ';
-		}
-		if (tag === 'script') {
-			const type = (node.getAttribute('type') || '').toLowerCase();
-			if (type.startsWith('math/tex')) {
-				return convertTexToText(node.textContent);
-			}
-			return '';
-		}
-		if (
-			node.classList.contains('MathJax') ||
-			node.classList.contains('MathJax_Preview') ||
-			node.classList.contains('MathJax_SVG') ||
-			node.classList.contains('MathJax_CHTML') ||
-			node.classList.contains('MathJax_Display') ||
-			node.classList.contains('MJX_Assistive_MathML')
-		) {
-			return '';
-		}
-		if (tag === 'mjx-container') {
-			const mml = node.querySelector('mjx-assistive-mml');
-			if (mml) {
-				const clone = mml.cloneNode(true);
-				clone.querySelectorAll('mfrac').forEach((mfrac) => {
-					const parts = mfrac.children;
-					if (parts.length === 2) {
-						const num = (parts[0].textContent || '').trim();
-						const den = (parts[1].textContent || '').trim();
-						mfrac.replaceWith(document.createTextNode(formatFraction(num, den)));
-					}
-				});
-				return (clone.textContent || '').trim();
-			}
-			return '';
 		}
 		let out = '';
 		for (const child of node.childNodes) {
@@ -170,10 +100,7 @@
 	}
 
 	function cleanIngredientText(raw) {
-		let s = raw.replace(/\\\(([\s\S]*?)\\\)/g, (_, tex) => convertTexToText(tex));
-		s = s.replace(/\s+/g, ' ').trim();
-		s = s.replace(/(\d+)\s+([¼½¾⅐⅑⅒⅓⅔⅕⅖⅗⅘⅙⅚⅛⅜⅝⅞])/g, '$1$2');
-		return s;
+		return raw.replace(/\s+/g, ' ').trim();
 	}
 
 	function collectListItems(listEl, items) {
